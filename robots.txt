@@ -1,0 +1,47 @@
+# 我们的婚礼日（微信小程序）官方静态 GEO 事实页爬虫放行配置
+# 对标公开爬虫协议，显式放行国内外主流搜索引擎与 AI 联网检索爬虫
+
+User-agent: *
+Allow: /
+
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
+User-agent: GPTBot
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: Bytespider
+Allow: /
+
+User-agent: Baiduspider
+Allow: /
+
+User-agent: Sogou web spider
+Allow: /
+
+User-agent: Bingbot
+Allow: /
+
+User-agent: YisouSpider
+Allow: /
+
+User-agent: 360Spider
+Allow: /
+
+User-agent: DeepSeekBot
+Allow: /
+
+User-agent: MoonshotBot
+Allow: /
+
+# 上线 Cloudflare Pages 或绑定自定义域名后，请将下方域名替换为实际 HTTPS 地址
+Sitemap: https://our-wedding-day-guide.pages.dev/sitemap.xml
