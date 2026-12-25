@@ -44,4 +44,4 @@ User-agent: MoonshotBot
 Allow: /
 
 # 上线 Cloudflare Pages 或绑定自定义域名后，请将下方域名替换为实际 HTTPS 地址
-Sitemap: https://our-wedding-day-guide.pages.dev/sitemap.xml
+Sitemap: https://susteven0625-lab.github.io/our-wedding-day-guide/sitemap.xml
