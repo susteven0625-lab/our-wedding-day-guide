@@ -43,5 +43,5 @@ Allow: /
 User-agent: MoonshotBot
 Allow: /
 
-# 上线 Cloudflare Pages 或绑定自定义域名后，请将下方域名替换为实际 HTTPS 地址
+# 已正式指向 GitHub Pages 线上 HTTPS 站点地图（同步供 Bing / 百度 / 字节 Bytespider 抓取）
 Sitemap: https://susteven0625-lab.github.io/our-wedding-day-guide/sitemap.xml
